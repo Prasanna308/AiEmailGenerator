@@ -1,4 +1,35 @@
-# React + Vite
+# AI Email Reply Generator
+
+An AI-powered web application that generates professional email replies based on user input.
+
+## 🚀 Features
+
+- Generate AI-based email replies
+- Tone selection (Formal, Casual, Professional, Friendly)
+- Reply length customization
+- Real-time response generation
+- Copy & regenerate reply functionality
+- User authentication (JWT)
+- Email history storage (MongoDB)
+
+## 🛠️ Tech Stack
+
+- Frontend: React.js
+- Backend: Node.js, Express.js
+- Database: MongoDB
+- AI: OpenAI API
+
+## 📸 Screenshots
+
+(Add your project screenshots here)
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/Prasanna308/AiEmailGenerator.git
+cd AiEmailGenerator
+npm install
+npm run dev# React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
